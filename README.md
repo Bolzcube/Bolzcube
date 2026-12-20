@@ -12,8 +12,10 @@ I’m an independent developer in Germany. I’m building **[BOLZCUBE](https://g
 
 - **[BOLZCUBE DS](https://github.com/Bolzcube/BOLZCUBE-OS#from-the-living-room-to-a-ds-lite)** — an experimental OS for an R4 card on the DS Lite. A free release is planned through the project website.
 - **[Monster Tamers](https://bolzcube.com/games.html?lang=en#monster-tamers)** — an adventure RPG you can try on Windows or in a mobile browser. [Get a demo invitation](https://bolzcube.com/?lang=en#interesse).
+- **[WildVale](https://github.com/Bolzcube/BOLZCUBE-OS#wildvale)** — my second game, a fantasy RPG in development with co-op planned. Choose your origin and class, then shape your character through talents and equipment.
+- **WinBolzcube** — the Windows version of BOLZCUBE, planned for a small fee. Pricing and release date are still open.
 - **[SNES audio boot HLE](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/SNES-audio.md)** — how the audio processor gets ready for the first note.
 
 I’m interested in talking to hardware and distribution partners about bringing the console to players.
 
-[Website](https://bolzcube.com/) · [Instagram](https://www.instagram.com/bolzcube/) · [Bilibili](https://space.bilibili.com/3747579766509236) · [Get in touch](mailto:kontakt@bolzcube.com)
+[Website](https://bolzcube.com/) · [Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236) · [Get in touch](mailto:kontakt@bolzcube.com)
