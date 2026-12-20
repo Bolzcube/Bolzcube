@@ -4,6 +4,8 @@
 
 I’m an independent developer in Germany. I’m building **[BOLZCUBE](https://github.com/Bolzcube/BOLZCUBE-OS)**, a living-room console that brings games from multiple generations into one controller-friendly library.
 
+**[December 2026 · Six systems on a DS Lite](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/December-2026.md)** · [News & screenshots](https://bolzcube.com/neuigkeiten.html?lang=en) · [Official website](https://bolzcube.com/?lang=en)
+
 [English](https://github.com/Bolzcube/BOLZCUBE-OS) · [Deutsch](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/Deutsch.md) · [简体中文](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/Chinese.md) · [Español](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/Spanish.md)
 
 [![Explore the BOLZCUBE prototype menu](https://raw.githubusercontent.com/Bolzcube/BOLZCUBE-OS/main/assets/interface.webp)](https://github.com/Bolzcube/BOLZCUBE-OS)
